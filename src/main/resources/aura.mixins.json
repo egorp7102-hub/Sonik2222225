@@ -1,0 +1,18 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.aura.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "LightmapTextureManagerMixin",
+    "ItemEntityRendererMixin",
+    "BackgroundRendererMixin",
+    "GameRendererMixin",
+    "EntityRenderDispatcherMixin",
+    "WorldRendererMixin",
+    "LivingEntityRendererMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

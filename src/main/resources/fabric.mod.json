@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "aura",
+  "version": "${version}",
+  "name": "Aura Client Mod",
+  "description": "Full visual & PvP client mod for Aura Launcher (1.21.11)",
+  "authors": ["s0nik_"],
+  "contact": {},
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "dev.aura.AuraClient"
+    ]
+  },
+  "mixins": [
+    "aura.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
