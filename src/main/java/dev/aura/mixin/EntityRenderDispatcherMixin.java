@@ -36,7 +36,7 @@ public class EntityRenderDispatcherMixin {
         float b = (hex & 0xFF) / 255.0f;
 
         Box box = entity.getBoundingBox().offset(-entity.getX(), -entity.getY(), -entity.getZ());
-        VertexRendering.drawBox(matrices, vertices, box, r, g, b, 1.0f);
+       //VertexRendering.drawBox(matrices, vertices, box, r, g, b, 1.0f);
         ci.cancel();
     }
 }

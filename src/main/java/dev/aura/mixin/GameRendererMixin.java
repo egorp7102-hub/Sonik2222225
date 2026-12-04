@@ -28,8 +28,8 @@ public class GameRendererMixin {
             case "FILM" -> tint = (alpha << 24) | 0xD8C28A;
         }
         if (tint != 0) {
-            DrawContext ctx = new DrawContext(client, client.getBufferBuilders().getEntityVertexConsumers());
-            ctx.fill(0, 0, client.getWindow().getScaledWidth(), client.getWindow().getScaledHeight(), tint);
+            //DrawContext ctx = new DrawContext(client, client.getBufferBuilders().getEntityVertexConsumers());
+            //ctx.fill(0, 0, client.getWindow().getScaledWidth(), client.getWindow().getScaledHeight(), tint);
         }
     }
 }

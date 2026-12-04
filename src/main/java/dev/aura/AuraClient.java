@@ -71,13 +71,13 @@ public class AuraClient implements ClientModInitializer {
                 BlockPos pos = BlockPos.ofFloored(px, py, pz);
 
                 if (Config.data.firefliesEnabled && client.world.isSkyVisible(pos) && !client.world.isDay()) {
-                    client.world.addParticle(ParticleTypes.GLOW, px, py, pz, 0.0, 0.01, 0.0);
+                    //client.world.addParticle(ParticleTypes.GLOW, px, py, pz, 0.0, 0.01, 0.0);
                 }
                 if (Config.data.caveDustEnabled && py < 45 && !client.world.isSkyVisible(pos)) {
-                    client.world.addParticle(ParticleTypes.WHITE_ASH, px, py, pz, 0.0, -0.005, 0.0);
+                    //client.world.addParticle(ParticleTypes.WHITE_ASH, px, py, pz, 0.0, -0.005, 0.0);
                 }
                 if (Config.data.worldParticlesEnabled && client.world.random.nextInt(3) == 0) {
-                    client.world.addParticle(ParticleTypes.END_ROD, px, py, pz, 0.0, 0.004, 0.0);
+                    //client.world.addParticle(ParticleTypes.END_ROD, px, py, pz, 0.0, 0.004, 0.0);
                 }
             }
         });
