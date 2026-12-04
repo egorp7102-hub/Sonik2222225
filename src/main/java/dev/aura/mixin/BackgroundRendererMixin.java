@@ -26,7 +26,7 @@ public class BackgroundRendererMixin {
                     //orig.y * (1.0f - s) + g * s,
                     //orig.z * (1.0f - s) + b * s,
                     //orig.w
-            ));
+            //));
         //}
     //}
 }
